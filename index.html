@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ahmed Tamish Portfolio - Specialist in Information Systems and Software Development.">
+    <title>Ahmed Tamish | Systems & IT Expert</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="rtl">
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="navbar__brand">A. TAMISH</a>
+
+                <ul class="navbar__list">
+                    <li><a href="#home" class="navbar__link" data-key="nav-home">الرئيسية</a></li>
+                    <li><a href="#about" class="navbar__link" data-key="nav-about">عني</a></li>
+                    <li><a href="#services" class="navbar__link" data-key="nav-services">خدماتي</a></li>
+                    <li><a href="#contact" class="navbar__link" data-key="nav-contact">اتصل بي</a></li>
+                </ul>
+
+                <button class="navbar__lang-btn" onclick="toggleLanguage()">English</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero__grid">
+                    <article class="hero__body">
+                        <h1 class="hero__heading" data-key="hero-title">أهلاً، أنا <span class="hero__accent">م/ أحمد
+                                طامش</span></h1>
+                        <p class="hero__description" data-key="hero-desc">أبتكر حلولاً رقمية متكاملة، من تطبيقات الويب
+                            الحديثة إلى أنظمة الموبايل باستخدام Flutter.</p>
+                        <a href="#contact" class="button button--primary" data-key="hero-btn">تواصل معي</a>
+                    </article>
+
+                    <div class="hero__visual-wrap">
+                        <img src="assets/profile.jpg" alt="Ahmed Tamish" class="hero__avatar">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section reveal" id="about">
+            <div class="container">
+                <h2 class="section__title" data-key="about-title">نبذة عني</h2>
+                <div class="glass-card" style="padding: 3rem; text-align: center;">
+                    <p class="about__text" data-key="about-text"
+                        style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">
+                        أنا أحمد طامش، متخصص في نظم المعلومات وتقنية المعلومات (IT). أمتلك خبرة في تحليل وتصميم الأنظمة،
+                        وتطوير تطبيقات الويب وتطبيقات الهواتف الذكية.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -- Expanded -->
+        <section class="section reveal" id="services">
+            <div class="container">
+                <h2 class="section__title" data-key="services-title">الخدمات الاحترافية</h2>
+
+                <div class="service-grid">
+                    <div class="feature-card glass-card reveal delay-1">
+                        <i class="fas fa-graduation-cap feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-1">مشاريع التخرج</h3>
+                        <p class="feature-card__text" data-key="service-1-desc">دعم أكاديمي وتقني شامل لمشاريع التخرج
+                            وفق أعلى المعايير.</p>
+                    </div>
+
+                    <div class="feature-card glass-card reveal delay-2">
+                        <i class="fas fa-laptop-code feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-2">تطوير الويب</h3>
+                        <p class="feature-card__text" data-key="service-2-desc">بناء منصات متفاعلة تضمن أفضل تجربة
+                            مستخدم.</p>
+                    </div>
+
+                    <div class="feature-card glass-card reveal delay-3">
+                        <i class="fab fa-flutter feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-3">نظم Flutter</h3>
+                        <p class="feature-card__text" data-key="service-3-desc">تطبيقات موبايل احترافية لنظامي iOS و
+                            Android.</p>
+                    </div>
+
+                    <div class="feature-card glass-card reveal delay-1">
+                        <i class="fas fa-desktop feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-4">حلول Desktop</h3>
+                        <p class="feature-card__text" data-key="service-4-desc">برمجيات سطح مكتب قوية لإدارة العمليات.
+                        </p>
+                    </div>
+
+                    <div class="feature-card glass-card reveal delay-2">
+                        <i class="fas fa-network-wired feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-5">الأنظمة المؤسسية</h3>
+                        <p class="feature-card__text" data-key="service-5-desc">تصميم بنية تحتية برمجية للشركات الكبيرة.
+                        </p>
+                    </div>
+
+                    <div class="feature-card glass-card reveal delay-3">
+                        <i class="fas fa-lightbulb feature-card__icon"></i>
+                        <h3 class="feature-card__title" data-key="service-6">استشارات تقنية</h3>
+                        <p class="feature-card__text" data-key="service-6-desc">تحليل المشكلات التقنية وتقديم حلول
+                            استراتيجية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section reveal" id="contact">
+            <div class="container">
+                <h2 class="section__title" data-key="contact-title">لنبدأ مشروعك القادم</h2>
+                <div class="glass-card" style="padding: 4rem; text-align: center;">
+                    <p data-key="contact-desc" style="font-size: 1.25rem; margin-bottom: 2rem;">جاهز لتحويل رؤيتك إلى
+                        واقع رقمي ملموس.</p>
+
+                    <div class="social-links" style="display: flex; justify-content: center; gap: 2rem;">
+                        <a href="https://wa.me/967770291452" class="social-icon" target="_blank"
+                            style="font-size: 2rem; color: #25d366;"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/ahmedcoding10" class="social-icon" target="_blank"
+                            style="font-size: 2rem; color: #e1306c;"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:ahmedtamis00@gmail.com" class="social-icon"
+                            style="font-size: 2rem; color: var(--color-accent-primary);"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="padding: 4rem 0; border-top: 1px solid var(--color-border); text-align: center; color: var(--color-text-muted);">
+        <p>&copy; 2024 Ahmed Tamish. Crafted for excellence.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
